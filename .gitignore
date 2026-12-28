@@ -1,0 +1,18 @@
+# Secrets & local sensitive data (NEVER commit)
+.env
+.env.*
+!.env.example
+secrets/
+output/
+*.key
+*.pem
+*.wif
+*.seed
+
+# Python / OS / archives
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+*.xlsx
